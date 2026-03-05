@@ -1,0 +1,50 @@
+[
+  {
+    "id": "5154c7e9-9108-4a27-b650-a71cfc124976",
+    "title": "asdasd",
+    "description": "asdasd",
+    "completed_at": "2026-03-05T18:07:00.693Z",
+    "created_at": "2026-03-05T18:06:15.373Z",
+    "updated_at": "2026-03-05T18:07:00.693Z"
+  },
+  {
+    "id": "d75c5060-0e82-4a71-9c66-ae381fd001c6",
+    "title": "Estudar Node.js",
+    "description": "Aprender sobre módulos e HTTP nativo",
+    "completed_at": "2026-03-05T18:07:01.711Z",
+    "created_at": "2026-03-05T18:06:38.429Z",
+    "updated_at": "2026-03-05T18:07:01.711Z"
+  },
+  {
+    "id": "b434206f-933b-4006-a4f9-232c13fa0faa",
+    "title": "Fazer exercícios",
+    "description": "Treinar por 30 minutos",
+    "completed_at": "2026-03-05T18:07:02.968Z",
+    "created_at": "2026-03-05T18:06:38.440Z",
+    "updated_at": "2026-03-05T18:07:02.968Z"
+  },
+  {
+    "id": "ca3af63a-6201-4df0-a5df-68a373e21b2d",
+    "title": "Ler documentação",
+    "description": "Ler docs do csv-parse",
+    "completed_at": "2026-03-05T18:07:05.007Z",
+    "created_at": "2026-03-05T18:06:38.448Z",
+    "updated_at": "2026-03-05T18:07:05.007Z"
+  },
+  {
+    "id": "c7ffacd5-1b4e-4913-93e3-d4a6c6de9ed5",
+    "title": "Assistir aulas",
+    "description": "Rocketseat Node.js",
+    "completed_at": "2026-03-05T18:07:04.275Z",
+    "created_at": "2026-03-05T18:06:38.453Z",
+    "updated_at": "2026-03-05T18:07:04.275Z"
+  },
+  {
+    "id": "e58f381b-f6a3-46ef-a32d-7e4edc60ff2b",
+    "title": "Revisar código",
+    "description": "Refatorar o projeto tasks-api",
+    "completed_at": "2026-03-05T18:07:05.912Z",
+    "created_at": "2026-03-05T18:06:38.462Z",
+    "updated_at": "2026-03-05T18:07:05.912Z"
+  }
+]
